@@ -1,0 +1,6 @@
+build/
+.gradle/
+*.json
+src/main/resources/application-local.yaml
+HELP.md
+.idea/
